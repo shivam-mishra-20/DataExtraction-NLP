@@ -1,0 +1,2 @@
+Budget, Sales KPI Dashboard using Power BI
+Project Description  Data Visualization Deliverables Presentation Map Dashboard API Integration  Data Visualization Tools Kibana Google Data Studio Microsoft Excel Microsoft Power BI Data Visualization Languages JavaScript SQL Python DAX  Demo From Complexity to Clarity: Transforming Data into Decisions through Mixed Modelling AWS CodePipeline is utilized for automatically building and deploying Lambda functions in AWS Dockerize the AWS Lambda for serverless architecture
